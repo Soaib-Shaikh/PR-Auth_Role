@@ -43,6 +43,16 @@ Link here:-
 - Flash messages for user feedback
 - Session management
 
+## 👑 Admin Account Details
+
+For first-time setup, register as a manager and the system will automatically create an admin account. After that, admin registration will be disabled.
+
+Default Admin Credentials (after first manager registration):
+- Email: samshaikh1192@gmail.com
+- Password: 1002
+
+Note: Keep these credentials secure and change the password after first login.
+
 ## 🛠️ Technologies Used
 
 ### Backend
@@ -98,16 +108,6 @@ SECRET_KEY=your-session-secret-key
 ```bash
 npm start
 ```
-
-## 👑 Admin Account Details
-
-For first-time setup, register as a manager and the system will automatically create an admin account. After that, admin registration will be disabled.
-
-Default Admin Credentials (after first manager registration):
-- Email: samshaikh1192@gmail.com
-- Password: 1002
-
-Note: Keep these credentials secure and change the password after first login.
 
 ## 🔐 Role Hierarchy
 
